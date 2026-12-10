@@ -1,0 +1,24 @@
+name: patch
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Patch the two lines
+        run: |
+          sed -i 's|<td>14 Road 9, Maadi, Cairo</td>|<td>BIS Department, Faculty of Commerce, Zamalek</td>|' contact.html
+          sed -i 's|Sewn in Maadi, sent within two working days.|Sewn in Cairo, sent within two working days.|' index.html
+          grep -n 'BIS Department, Faculty of Commerce, Zamalek' contact.html
+          grep -n 'Sewn in Cairo' index.html
+      - name: Commit and push
+        run: |
+          git config user.name 'PawWear Web Team'
+          git config user.email 'hello@pawwear.example'
+          git add -A
+          git commit -m 'Fix the workshop address and the shipping line' || true
+          git push
