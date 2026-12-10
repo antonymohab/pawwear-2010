@@ -340,38 +340,115 @@ td.footer a {
 	font-size: 10px;
 }
 
-/* ---------------- small screens ---------------- */
-/* Added so the site still opens on a laptop with a small window.
+/* ---------------- small screens / responsive ---------------- */
+/* Added so the site opens properly on phones, tablets and laptops.
    1024x768 is still the recommended resolution! */
 
+table.layout {
+	width: 100%;
+	max-width: 1000px;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+body {
+	overflow-wrap: break-word;
+	-webkit-text-size-adjust: 100%;
+}
+
+td.navbar a {
+	display: inline-block;
+}
+
 @media screen and (max-width: 940px) {
-	table.layout {
-		width: 100%;
+	td.topbar {
+		padding: 6px 8px 6px 8px;
 	}
-	td.sidebar {
-		width: 150px;
-	}
-	img.photo {
-		max-width: 100%;
+	span.sitetitle {
+		font-size: 26px;
 	}
 	td.content {
-		padding: 8px 8px 10px 8px;
+		padding: 10px 10px 12px 10px;
 	}
 }
 
 @media screen and (max-width: 700px) {
-	td.sidebar {
-		display: none;
+	body {
+		padding: 0px 0px 12px 0px;
 	}
-	table.herotbl, table.herotbl tr, table.herotbl td {
+	table.layout {
+		border-left: 0px;
+		border-right: 0px;
+	}
+	td.topbar {
+		padding: 6px 6px 6px 6px;
+	}
+	td.navbar {
+		padding: 4px 4px 4px 4px;
+	}
+	td.navbar a {
+		padding: 2px 5px 2px 5px;
+	}
+	table.herotbl, table.herotbl tr, table.herotbl td,
+	table.products, table.products tr, table.products td,
+	td.footer table, td.footer tr, td.footer td {
 		display: block;
 		width: auto;
 	}
-	table.products, table.products tr, table.products td {
+	td.footer {
+		text-align: left;
+	}
+	table.form {
+		width: 100%;
+	}
+	table.form, table.form tr, table.form td {
 		display: block;
 		width: auto;
+	}
+	table.form td {
+		padding: 2px 8px 2px 8px;
+	}
+	table.form td.label {
+		text-align: left;
+		width: auto;
+		padding-top: 8px;
+	}
+	input.text, textarea, select {
+		width: 100%;
+		box-sizing: border-box;
 	}
 	table.datagrid {
+		font-size: 11px;
+	}
+	table.datagrid th, table.datagrid td {
+		padding: 4px 4px 4px 4px;
+	}
+	h1 {
+		font-size: 19px;
+	}
+}
+
+@media screen and (max-width: 520px) {
+	span.sitetitle {
+		font-size: 22px;
+	}
+	span.tagline {
 		font-size: 10px;
+		letter-spacing: 0px;
+	}
+	table.datagrid, table.datagrid tbody, table.datagrid tr,
+	table.datagrid td, table.datagrid th {
+		display: block;
+		width: auto;
+	}
+	table.datagrid th {
+		display: none;
+	}
+	table.datagrid tr {
+		border-bottom: 1px solid #CCCC99;
+		padding: 4px 0px 4px 0px;
 	}
 }
