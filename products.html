@@ -24,7 +24,7 @@
 </table>
 </td>
 </tr>
-<tr><td colspan="2" class="navbar"><a href="index.html">Home</a> <span class="sep">|</span> <a href="about.html">About</a> <span class="sep">|</span> <a href="products.html">Products</a> <span class="sep">|</span> <a href="register.html">Register</a> <span class="sep">|</span> <a href="login.html">Login</a> <span class="sep">|</span> <a href="contact.html">Contact</a> <span class="sep">|</span> <a href="guestbook.html">Guestbook</a></td></tr>
+<tr><td colspan="2" class="navbar"><a href="index.html">Home</a> <span class="sep">|</span> <a href="about.html">About</a> <span class="sep">|</span> <a href="products.html">Products</a> <span class="sep">|</span> <a href="register.html">Register</a> <span class="sep">|</span> <a href="login.html">Login</a> <span class="sep">|</span> <a href="contact.html">Contact</a> <span class="sep">|</span> <a href="guestbook.html">Guestbook</a> <span class="sep">|</span> <a href="cart.html">Cart</a></td></tr>
 <tr>
 <td colspan="2" class="content">
 <h1>The collection</h1>
@@ -36,39 +36,44 @@
 <table class="products" border="0" cellpadding="0" cellspacing="0">
 <tr><td class="head" colspan="2">OUR PRODUCTS</td></tr>
 <tr>
-<td width="132" align="center"><img src="images/product-vest.png" class="photo" width="112" height="84" alt="Padded dog vest in green with a yellow strap" border="0"></td>
+<td width="132" align="center"><img src="images/photo-vest.jpg" class="photo" width="112" height="112" alt="Dog wearing the padded PawWear vest" border="0"></td>
 <td><h3>Padded Dog Vest</h3>
 <span class="price">EGP 520</span><br>
 Padded vest with a clip buckle for cold morning walks.<br>
-<a href="mailto:hello@pawwear.example?subject=Order%20-%20Padded%20Dog%20Vest">Order by email</a></td>
+<a href="mailto:hello@pawwear.example?subject=Order%20-%20Padded%20Dog%20Vest">Order by email</a> &nbsp;
+<input type="button" class="button" value="Add to cart" onclick="pawwearCartAdd('Padded Dog Vest',520)"></td>
 </tr>
 <tr>
-<td align="center"><img src="images/product-bone.png" class="photo" width="112" height="84" alt="Oven baked beef chew bone" border="0"></td>
+<td align="center"><img src="images/photo-bone.jpg" class="photo" width="112" height="112" alt="Beef chew bone" border="0"></td>
 <td><h3>Beef Chew Bone</h3>
 <span class="price">EGP 140</span><br>
 Oven-baked beef bone that keeps a dog busy for an hour.<br>
-<a href="mailto:hello@pawwear.example?subject=Order%20-%20Beef%20Chew%20Bone">Order by email</a></td>
+<a href="mailto:hello@pawwear.example?subject=Order%20-%20Beef%20Chew%20Bone">Order by email</a> &nbsp;
+<input type="button" class="button" value="Add to cart" onclick="pawwearCartAdd('Beef Chew Bone',140)"></td>
 </tr>
 <tr>
-<td align="center"><img src="images/product-bowl.png" class="photo" width="112" height="84" alt="Steel dog food bowl with kibble in it" border="0"></td>
+<td align="center"><img src="images/photo-bowl.jpg" class="photo" width="112" height="112" alt="Food bowl with kibble in it" border="0"></td>
 <td><h3>Steel Food Bowl</h3>
 <span class="price">EGP 240</span><br>
 Non-slip steel bowl, 700 ml, goes in the dishwasher.<br>
-<a href="mailto:hello@pawwear.example?subject=Order%20-%20Steel%20Food%20Bowl">Order by email</a></td>
+<a href="mailto:hello@pawwear.example?subject=Order%20-%20Steel%20Food%20Bowl">Order by email</a> &nbsp;
+<input type="button" class="button" value="Add to cart" onclick="pawwearCartAdd('Steel Food Bowl',240)"></td>
 </tr>
 <tr>
-<td align="center"><img src="images/product-food.png" class="photo" width="112" height="84" alt="Red bag of dry dog food" border="0"></td>
+<td align="center"><img src="images/photo-food.jpg" class="photo" width="112" height="112" alt="Dry dog food kibble" border="0"></td>
 <td><h3>Dry Dog Food 3 kg</h3>
 <span class="price">EGP 480</span><br>
 Chicken and rice kibble for adult dogs, 3 kg bag.<br>
-<a href="mailto:hello@pawwear.example?subject=Order%20-%20Dry%20Dog%20Food%203%20kg">Order by email</a></td>
+<a href="mailto:hello@pawwear.example?subject=Order%20-%20Dry%20Dog%20Food%203%20kg">Order by email</a> &nbsp;
+<input type="button" class="button" value="Add to cart" onclick="pawwearCartAdd('Dry Dog Food 3 kg',480)"></td>
 </tr>
 <tr>
-<td align="center"><img src="images/product-rope.png" class="photo" width="112" height="84" alt="Blue and white cotton rope dog toy" border="0"></td>
+<td align="center"><img src="images/photo-rope.jpg" class="photo" width="112" height="112" alt="Dog playing with a cotton rope toy" border="0"></td>
 <td><h3>Cotton Rope Toy</h3>
 <span class="price">EGP 170</span><br>
 Braided cotton rope for tug and fetch.<br>
-<a href="mailto:hello@pawwear.example?subject=Order%20-%20Cotton%20Rope%20Toy">Order by email</a></td>
+<a href="mailto:hello@pawwear.example?subject=Order%20-%20Cotton%20Rope%20Toy">Order by email</a> &nbsp;
+<input type="button" class="button" value="Add to cart" onclick="pawwearCartAdd('Cotton Rope Toy',170)"></td>
 </tr>
 </table>
 
@@ -111,6 +116,15 @@ Braided cotton rope for tug and fetch.<br>
 </tr>
 </table>
 
+<div class="note" style="font-size:10px">
+<b>Photo credits:</b> vest by <a href="https://commons.wikimedia.org/wiki/File:Dog_in_snow_jacket.jpg">Magda K</a> (CC0),
+chew by <a href="https://commons.wikimedia.org/wiki/File:Rawhide_dog_chew_treat.jpg">Alan Levine</a> (CC0),
+bowl by <a href="https://commons.wikimedia.org/wiki/File:Dog_food_in_a_bowl.jpg">James Redekop</a> (CC BY-SA 2.0),
+food by <a href="https://commons.wikimedia.org/wiki/File:Dog_food_203365.jpg">Anne Hornyak</a> (CC BY-SA 2.0),
+rope toy by <a href="https://commons.wikimedia.org/wiki/File:Maltipoo_with_rope_toy_(95554).jpg">Rhododendrites</a> (CC BY-SA 4.0).
+All from Wikimedia Commons.
+</div>
+
 <p align="center"><a href="index.html">&lt;&lt; back to the home page</a></p>
 
 </td>
@@ -131,7 +145,7 @@ Antony Mohab Maher 512497961 - Home page &amp; navigation bar<br>
 Seif Wael Kamel 512400558 - About page<br>
 Waad Ahmed Mohamed 512497265 - Products page<br>
 Zeina Khaled Ahmed 512496014 - Register &amp; Login pages<br>
-Laila Ahmed allam soheim 512496849
+Laila Ahmed Allam 512496849 - Contact &amp; Guestbook pages &amp; shopping cart
 </td>
 </tr>
 </table>
@@ -139,5 +153,6 @@ Laila Ahmed allam soheim 512496849
 </td></tr>
 </table>
 </center>
+<script type="text/javascript" src="cart.js"></script>
 </body>
 </html>
