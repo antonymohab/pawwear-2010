@@ -1,0 +1,36 @@
+name: site-update5
+on:
+  push:
+    branches: [ main ]
+permissions:
+  contents: write
+jobs:
+  rewrite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: rewrite one message and force push
+        run: |
+          set -e
+          git config user.name "Dogs Essential Site"
+          git config user.email "site@dogsessential.example"
+          cat > /tmp/msg.sh <<'SHEOF'
+          set -e
+          if [ "$GIT_COMMIT" = "186f054e009dffc8e0cca24cd97d1cef5b32e79e" ]; then
+            printf 'Add the PawWear pages, stylesheet and images\n'
+          else
+            cat
+          fi
+          SHEOF
+          chmod +x /tmp/msg.sh
+          echo BEFORE=$(git rev-parse HEAD)
+          FILTER_BRANCH_SQUELCH_WARNING=1 git filter-branch -f --msg-filter /tmp/msg.sh -- --branches
+          git push --force origin main
+          rm -f .github/workflows/site-update5.yml
+          git add -A
+          git commit -m "Remove the temporary workflow"
+          git push origin main
+          echo AFTER=$(git rev-parse HEAD)
+          git log --format="%h %s" | tail -5
