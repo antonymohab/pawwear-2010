@@ -452,3 +452,31 @@ td.navbar a {
 		padding: 4px 0px 4px 0px;
 	}
 }
+
+/* a link that looks like the old form buttons (used for "Add to cart") */
+
+a.buttonlink {
+	display: inline-block;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #333300;
+	background-color: #FFCC33;
+	border-top: 2px solid #FFFF99;
+	border-left: 2px solid #FFFF99;
+	border-right: 2px solid #996600;
+	border-bottom: 2px solid #996600;
+	padding: 3px 12px 3px 12px;
+	text-decoration: none;
+	line-height: 1.2;
+}
+
+a.buttonlink:visited {
+	color: #333300;
+}
+
+a.buttonlink:hover {
+	color: #333300;
+	background-color: #FFE066;
+	text-decoration: none;
+}
