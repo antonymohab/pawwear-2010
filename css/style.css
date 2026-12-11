@@ -256,6 +256,10 @@ input.button {
 	font-size: 11px;
 }
 
+img.logophoto {
+	border: 1px solid #FFFFFF;
+}
+
 /* ---------------- cart (CSS only, one item at a time) ---------------- */
 
 .cartbox {
