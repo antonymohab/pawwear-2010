@@ -256,6 +256,52 @@ input.button {
 	font-size: 11px;
 }
 
+/* ---------------- cart (CSS only, one item at a time) ---------------- */
+
+.cartbox {
+	border: 1px solid #999999;
+	background-color: #FFFFF0;
+	margin: 8px 0px 10px 0px;
+}
+
+.cartrow {
+	display: none;
+	border-bottom: 1px solid #CCCC99;
+	padding: 6px 8px 6px 8px;
+	font-size: 12px;
+}
+
+.cartrow:target {
+	display: block;
+}
+
+.cartrow:target ~ .empty-cart {
+	display: none;
+}
+
+td.cartitem {
+	text-align: left;
+	vertical-align: middle;
+}
+
+td.cartprice {
+	text-align: right;
+	vertical-align: middle;
+	width: 90px;
+}
+
+td.cartremove {
+	text-align: right;
+	vertical-align: middle;
+	width: 70px;
+	font-size: 11px;
+}
+
+.empty-cart {
+	padding: 10px 8px 10px 8px;
+	font-size: 12px;
+}
+
 /* ---------------- footer ---------------- */
 
 td.footer {
